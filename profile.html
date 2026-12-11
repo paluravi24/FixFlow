@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixFlow - Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="profile-page">
+
+        <button class="settings-button" onclick="window.location.href='profile.html'">
+            ⚙
+        </button>
+
+        <img src="images/FixFlow-logo.png" class="home-logo" alt="FixFlow Logo">
+
+        <h1 class="tracking-heading profile-heading">My Profile</h1>
+
+        <div class="profile-card">
+
+            <div class="profile-avatar">👤</div>
+
+            <h2 id="profile-name">Resident Name</h2>
+            <p class="profile-subtitle">Apartment Resident</p>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-detail">
+                <strong>Full Name</strong>
+                <p id="profile-fullname">-</p>
+            </div>
+
+            <div class="profile-detail">
+                <strong>Community Name</strong>
+                <p id="profile-community">-</p>
+            </div>
+
+            <div class="profile-detail">
+                <strong>Email Address</strong>
+                <p id="profile-email">-</p>
+            </div>
+
+        </div>
+
+        <button class="logout-button" onclick="window.location.href='login.html'">
+            Log Out
+        </button>
+
+    </div>
+
+    <nav class="bottom-nav">
+
+        <a href="notifs.html" class="nav-item">
+            <span>♧</span>
+            <small>Notifications</small>
+        </a>
+
+        <a href="requests.html" class="nav-item">
+            <span>▤</span>
+            <small>Requests</small>
+        </a>
+
+        <a href="home.html" class="nav-item">
+            <span>⌂</span>
+            <small>Home</small>
+        </a>
+
+        <a href="report.html" class="nav-item">
+            <span>🔧</span>
+            <small>Report</small>
+        </a>
+
+        <a href="profile.html" class="nav-item active">
+            <span>◎</span>
+            <small>Profile</small>
+        </a>
+
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

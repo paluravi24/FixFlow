@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixFlow - Report an Issue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="report-page">
+
+        <button class="settings-button" aria-label="Settings">⚙</button>
+
+        <img src="images/FixFlow-logo.png" class="home-logo" alt="FixFlow Logo">
+
+        <h1 class="report-heading">Report an issue</h1>
+
+        <form id="report-form">
+
+            <div class="report-form-box">
+
+                <div class="report-field">
+                    <label for="issue-type">Type of issue</label>
+                    <select id="issue-type" required>
+                        <option value="">Select issue</option>
+                        <option>Plumbing</option>
+                        <option>Electrical</option>
+                        <option>Air conditioning</option>
+                        <option>Lift / Elevator</option>
+                        <option>Lighting</option>
+                        <option>Cleaning</option>
+                        <option>Structural damage</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="report-field">
+                    <label for="description">Description</label>
+                    <textarea id="description" placeholder="Add text" required></textarea>
+                </div>
+
+                <div class="report-field">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" placeholder="Add text" required>
+                </div>
+
+                <div class="report-field">
+                    <label for="photo">Photo/video</label>
+                    <input type="file" id="photo" accept="image/*,video/*">
+                </div>
+
+            </div>
+
+            <button type="submit" class="submit-request-button">
+                Submit request
+            </button>
+
+            <p id="report-message"></p>
+
+        </form>
+
+    </main>
+
+    <nav class="bottom-nav">
+
+        <a href="notifs.html" class="nav-item">
+            <span>♧</span>
+            <small>Notifications</small>
+        </a>
+
+        <a href="requests.html" class="nav-item">
+            <span>▤</span>
+            <small>Requests</small>
+        </a>
+
+        <a href="home.html" class="nav-item">
+            <span>⌂</span>
+            <small>Home</small>
+        </a>
+
+        <a href="report.html" class="nav-item active">
+            <span>🔧</span>
+            <small>Report</small>
+        </a>
+
+        <a href="profile.html" class="nav-item">
+            <span>◎</span>
+            <small>Profile</small>
+        </a>
+
+    </nav>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

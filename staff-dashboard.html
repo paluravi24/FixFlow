@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixFlow - Staff Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="staff-dashboard-page">
+
+        <button class="settings-button" onclick="window.location.href='staff-login.html'">
+            ⚙
+        </button>
+
+        <img src="images/FixFlow-logo.png" class="home-logo" alt="FixFlow Logo">
+
+        <h1 class="tracking-heading">Staff Dashboard</h1>
+
+        <p class="staff-dashboard-intro">
+            Manage resident maintenance requests
+        </p>
+
+        <div class="staff-summary">
+            <h2>All Requests</h2>
+            <p>Total requests: <strong id="total-requests">0</strong></p>
+        </div>
+
+        <div id="staff-requests-container">
+            <!-- Requests will appear here -->
+        </div>
+
+        <button class="staff-logout-button"
+            onclick="window.location.href='staff-login.html'">
+            Log Out
+        </button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

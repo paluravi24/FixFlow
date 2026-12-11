@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixFlow - Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#BDE9FF">
+</head>
+
+<body>
+
+    <main class="signup-page">
+
+       <img src="images/FixFlow-logo.png" class="logo" alt="FixFlow Logo">
+       
+
+        <p class="welcome">Welcome to</p>
+        <h1 class="brand-name">FixFlow</h1>
+
+        <p class="intro">First time here? Sign up now!</p>
+
+        <form id="signup-form">
+
+            <div class="input-box">
+
+                <div class="input-row">
+                    <label for="fullname">Full name:</label>
+                    <input type="text" id="fullname" required>
+                </div>
+
+                <div class="input-row">
+                    <label for="email">Email/phone number:</label>
+                    <input type="text" id="email" required>
+                </div>
+
+                <div class="input-row">
+                    <label for="community">Community name:</label>
+                    <input type="text" id="community" required>
+                </div>
+
+                <div class="input-row">
+                    <label for="password">Create password:</label>
+                    <input type="password" id="password" required>
+                </div>
+
+                <div class="input-row">
+                    <label for="confirm-password">Confirm password:</label>
+                    <input type="password" id="confirm-password" required>
+                </div>
+
+            </div>
+
+            <button type="submit" class="signup-button">Sign up!</button>
+
+            <p class="login-text">Already have an account?</p>
+            <a href="login.html" class="login-link">Log in</a>
+
+            <p id="message"></p>
+
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+
+    <script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function() {
+        navigator.serviceWorker.register("./service-worker.js")
+            .then(function() {
+                console.log("FixFlow service worker registered!");
+            })
+            .catch(function(error) {
+                console.log("Service worker registration failed:", error);
+            });
+    });
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FixFlow - Staff Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="staff-login-page">
+
+        <img src="images/FixFlow-logo.png" class="logo" alt="FixFlow Logo">
+
+        <h1 class="staff-login-heading">Staff Login</h1>
+
+        <p class="staff-login-intro">
+            Welcome, Maintenance Team!
+        </p>
+
+        <form id="staff-login-form">
+
+            <div class="staff-input-box">
+                <label for="staff-id">Staff ID</label>
+                <input type="text" id="staff-id" required>
+            </div>
+
+            <div class="staff-input-box">
+                <label for="staff-password">Password</label>
+                <input type="password" id="staff-password" required>
+            </div>
+
+            <button type="submit" class="staff-login-button">
+                Log In
+            </button>
+
+            <p id="staff-login-message"></p>
+
+        </form>
+
+        <p class="staff-resident-link">
+            Resident?
+            <a href="login.html">Go to Resident Login</a>
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
